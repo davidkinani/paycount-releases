@@ -6,6 +6,14 @@
         <description>Updates for PayCount</description>
         <language>en</language>
         <item>
+            <title>Adds a Settings option to show or hide the currency symbol in the menu bar.</title>
+            <pubDate>Mon, 20 Jul 2026 13:14:06 -0500</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidkinani/paycount-releases/releases/download/v1.1.1/PayCount-1.1.1.dmg" sparkle:edSignature="HbQNdR1MXwp/dRZ/UMC1fB+YYHrEv7cQ/WmW632IR0SJG5JgQ+r6ZqPQlS/eq380aApSDj8J9TUccKoPFmBSBQ==" length="2210063" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Adds automatic updates: the app now keeps itself up to date in the background and installs updates on quit. A Check for Updates option is available in the menu.</title>
             <pubDate>Mon, 20 Jul 2026 07:29:12 -0500</pubDate>
             <sparkle:version>2</sparkle:version>
