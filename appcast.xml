@@ -1,9 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>PayCount</title>
         <link>https://updates.davidkinani.com/appcast.xml</link>
         <description>Updates for PayCount</description>
         <language>en</language>
+        <item>
+            <title>Adds automatic updates: the app now keeps itself up to date in the background and installs updates on quit. A Check for Updates option is available in the menu.</title>
+            <pubDate>Mon, 20 Jul 2026 07:29:12 -0500</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidkinani/paycount-releases/releases/download/v1.1.0/PayCount-1.1.0.dmg" sparkle:edSignature="+R2pQketZyO0VvBVI1OSOzuFR2EeXpeSFlkdBBRB6gEKG9W+pXZgsgptJ09yQMIqnHBf+Yj+3k4iR2JtqQaaBQ==" length="2207080" type="application/octet-stream" />
+        </item>
     </channel>
 </rss>
