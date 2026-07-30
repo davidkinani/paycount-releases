@@ -6,6 +6,14 @@
         <description>Updates for PayCount</description>
         <language>en</language>
         <item>
+            <title>Now free for everyone: no trial and no license key. Rows also show the full daily work window, e.g. 9:00 AM–5:00 PM, instead of just a start time.</title>
+            <pubDate>Wed, 29 Jul 2026 20:33:43 -0500</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidkinani/paycount-releases/releases/download/v1.2.0/PayCount-1.2.0.dmg" sparkle:edSignature="OHBowWvPTKXCyj91pr8Tpw385LRIqKCQfOgvItBr5sm110zUnRZIVv62sQyV92Xla0arAaqw8UrQdUw1PhGNDw==" length="2078553" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Adds a Settings option to show or hide the currency symbol in the menu bar.</title>
             <pubDate>Mon, 20 Jul 2026 13:14:06 -0500</pubDate>
             <sparkle:version>3</sparkle:version>
