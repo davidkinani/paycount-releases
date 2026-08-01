@@ -6,6 +6,14 @@
         <description>Updates for PayCount</description>
         <language>en</language>
         <item>
+            <title>Update controls now appear only when an update is available.</title>
+            <pubDate>Sat, 01 Aug 2026 15:06:42 -0500</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidkinani/paycount-releases/releases/download/v1.2.2/PayCount-1.2.2.dmg" sparkle:edSignature="upic0JaoRYlwk1X91V32AcOoco00rBhbgPLm1PvwuZV3YzPUCD4gLU+IyHFvxHoYiTkqGTt/A77MSRaUp9MhDQ==" length="1976562" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Fixes editing saved income sources so their existing details load correctly.</title>
             <pubDate>Sat, 01 Aug 2026 14:12:22 -0500</pubDate>
             <sparkle:version>5</sparkle:version>
