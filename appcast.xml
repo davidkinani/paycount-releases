@@ -6,6 +6,14 @@
         <description>Updates for PayCount</description>
         <language>en</language>
         <item>
+            <title>Fixes editing saved income sources so their existing details load correctly.</title>
+            <pubDate>Sat, 01 Aug 2026 14:12:22 -0500</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidkinani/paycount-releases/releases/download/v1.2.1/PayCount-1.2.1.dmg" sparkle:edSignature="13RFabrir8YB7eZxmfk9/ZOBc86AmMgdD/3wpmBF1DWGO7U/jLyALyvuCT3D3nOci8khO6mqndE/O2lVzwkJAw==" length="1957789" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Now free for everyone: no trial and no license key. Rows also show the full daily work window, e.g. 9:00 AM–5:00 PM, instead of just a start time.</title>
             <pubDate>Wed, 29 Jul 2026 20:33:43 -0500</pubDate>
             <sparkle:version>4</sparkle:version>
